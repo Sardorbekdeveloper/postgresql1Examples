@@ -7,7 +7,7 @@ Create database fruit;
 
 Drop table  if exists mevalar;
 
--- 3 fruit degan database yaratib kerakli barcha tablelarni yaratib kerakli columnlarni qo'shing (Eslatma: rasmda xuddi shunday yozilgan)
+-- 3 fruit degan database yaratib kerakli barcha tablelarni yaratib kerakli columnlarni qo'shing 
 
 
    
